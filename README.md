@@ -10,16 +10,11 @@ No secrets are included in this package.
 ## Install
 
 ```bash
-# private repo — requires GitHub access to nvshawn/pi-nvidia-inference
 pi install git:github.com/nvshawn/pi-nvidia-inference@main
 
 # or from a local checkout
 pi install ./pi-nvidia-inference
 ```
-
-> The repo is private: pi clones over HTTPS, so the installing machine needs
-> git credentials for GitHub — with the GitHub CLI, run `gh auth setup-git`
-> (or configure another credential helper) before `pi install`.
 
 ## Authenticate (pick one)
 
