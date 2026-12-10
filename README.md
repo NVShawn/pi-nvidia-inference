@@ -17,6 +17,10 @@ pi install git:github.com/nvshawn/pi-nvidia-inference@main
 pi install ./pi-nvidia-inference
 ```
 
+> The repo is private: pi clones over HTTPS, so the installing machine needs
+> git credentials for GitHub — with the GitHub CLI, run `gh auth setup-git`
+> (or configure another credential helper) before `pi install`.
+
 ## Authenticate (pick one)
 
 1. **Environment variable** — `export NVIDIA_API_KEY=nvapi-...`
