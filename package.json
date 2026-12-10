@@ -1,0 +1,18 @@
+{
+  "name": "pi-nvidia-inference",
+  "version": "1.0.0",
+  "description": "NVIDIA Inference API provider for Pi: live model catalog refresh at startup, responses/chat API routing, and models.dev pricing",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nvshawn/pi-nvidia-inference.git"
+  },
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
